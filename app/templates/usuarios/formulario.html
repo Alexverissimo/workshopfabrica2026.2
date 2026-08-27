@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar usuário</title>
+</head>
+
+<body>
+
+    <h1>Cadastrar usuário</h1>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            Cadastrar
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="{% url 'home' %}">
+        Voltar
+    </a>
+
+</body>
+
+</html>

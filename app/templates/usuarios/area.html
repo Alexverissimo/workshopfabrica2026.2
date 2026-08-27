@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Área do usuário</title>
+</head>
+
+<body>
+
+    <h1>Olá, {{usuario.first_name}}!</h1>
+
+    <p>
+        Você está logado.
+    </p>
+
+    <p>
+        Email: {{ usuario.email }}
+    </p>
+
+    <p>
+        Telefone: {{ usuario.phone }}
+    </p>
+
+    <a href="{% url 'logout' %}">
+        Sair
+    </a>
+
+</body>
+
+</html>

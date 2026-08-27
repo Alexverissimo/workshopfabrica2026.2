@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuários</title>
+</head>
+
+<body>
+
+    <h1>Lista de usuários</h1>
+
+    {% for usuario in usuarios %}
+
+        <div>
+            <h2>
+                {{ usuario.first_name }}
+                {{ usuario.last_name }}
+            </h2>
+
+            <p>Email: {{ usuario.email }}</p>
+            <p>Idade: {{ usuario.age }}</p>
+            <p>Telefone: {{ usuario.phone }}</p>
+        </div>
+
+        <hr>
+
+    {% empty %}
+
+        <p>Nenhum usuário cadastrado.</p>
+
+    {% endfor %}
+
+</body>
+</html>
